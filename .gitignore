@@ -1,0 +1,8 @@
+/build/
+/build-debug/
+/.cache/
+/compile_commands.json
+/saves/
+*.o
+*.a
+*.gch

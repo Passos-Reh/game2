@@ -1,0 +1,17 @@
+{
+  "configurations": [
+    {
+      "name": "Linux",
+      "compileCommands": "${workspaceFolder}/build/compile_commands.json",
+      "includePath": [
+        "${workspaceFolder}/src",
+        "${workspaceFolder}/build/_deps/ozz-src/include",
+        "${workspaceFolder}/build/_deps/fastnoiselite-src/Cpp",
+        "${workspaceFolder}/build/_deps/raylib-src/src",
+        "${workspaceFolder}/build/_deps/joltphysics-src"
+      ],
+      "cppStandard": "c++20"
+    }
+  ],
+  "version": 4
+}

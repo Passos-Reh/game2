@@ -1,0 +1,26 @@
+{
+  "materiais": [
+    {
+      "id": "madeira", "nome": "Madeira", "visual": "madeira",
+      "densidade": 550, "compressao": 12000, "vaoMaximo": 4.5, "custoM3": 80,
+      "estoqueInicial": 24, "cor": [158, 112, 74]
+    },
+    {
+      "id": "pedra", "nome": "Pedra", "visual": "pedra",
+      "densidade": 2200, "compressao": 50000, "vaoMaximo": 2.5, "custoM3": 220,
+      "estoqueInicial": 14, "cor": [150, 144, 138]
+    },
+    {
+      "id": "telha", "nome": "Telha", "visual": "madeira",
+      "densidade": 420, "compressao": 30000, "vaoMaximo": 4.0, "custoM3": 120,
+      "estoqueInicial": 12, "cor": [186, 92, 64]
+    }
+  ],
+  "pecas": [
+    { "id": "pilar",  "nome": "Pilar",  "celulas": [1, 6, 1], "fatorVao": 0.0, "cargaUtil": 0 },
+    { "id": "viga",   "nome": "Viga",   "celulas": [8, 1, 1], "fatorVao": 1.0, "cargaUtil": 0 },
+    { "id": "piso",   "nome": "Piso",   "celulas": [4, 1, 4], "fatorVao": 1.0, "cargaUtil": 200 },
+    { "id": "parede", "nome": "Parede", "celulas": [4, 6, 1], "fatorVao": 2.0, "cargaUtil": 0 },
+    { "id": "bloco",  "nome": "Bloco",  "celulas": [24, 12, 24], "fatorVao": 1.5, "cargaUtil": 0 }
+  ]
+}
